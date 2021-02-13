@@ -50,3 +50,9 @@ Clicking adds the given instruction to the end of the edited code.
 The status bar contains the name of the currently opened file.
 
 In edit and continuous debug mode, the bar is blue, while in step-by-step debug mode it is orange.
+
+# Zoom
+
+If the mouse is over the window (not the place to edit text) and **Ctrl+mouse scroll up** is used, it will increase the font size in the editing area and the console.
+
+Similarly, **Ctrl+mouse scroll down** reduces the font size.
