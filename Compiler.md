@@ -10,7 +10,7 @@ These are:
 ## Compiling from command line
 To compile the program, the invocation must follow this pattern:
 ```console
-PancakeStack_Compiler.exe output_name -wait -nonewline
+PancakeStack_Compiler.exe source_code output_name -wait -nonewline
 ```
 Flags are of course optional.
 
