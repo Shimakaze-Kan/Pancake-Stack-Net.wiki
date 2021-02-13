@@ -11,7 +11,7 @@ The menu has 5 elements.<br>
 ## Format
 1. Format<br>Opens a new window that allows you to change the font and its size
 ![Format](https://i.imgur.com/8XcqDig.png)<br>
-2. Replace<br>Opens a sub-window that allows you to change parts of the text. This can also be achieved by using the keyboard **shortcut Ctrl+R**.
+2. Replace<br>Opens a sub-window that allows you to change parts of the text. This can also be achieved by using the keyboard **shortcut Ctrl+R**.<br>
 ![Replace](https://i.imgur.com/lPF3OoY.png)<br>
 3. Word Wrap<br>Changes the behavior of text wrapping.
 ## Debugger
