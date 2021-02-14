@@ -8,6 +8,7 @@
     * [Continuous debugging][continuousdebugging]
     * [Step by step debugging][stepbystepdebugging]
     * [Errors][errors]
+* [Valid code][validcode]
 
 [home]: https://github.com/Shimakaze-Kan/Pancake-Stack-Net/wiki
 [gettingstarted]: https://github.com/Shimakaze-Kan/Pancake-Stack-Net/wiki/Getting-Started
@@ -18,3 +19,4 @@
 [continuousdebugging]: https://github.com/Shimakaze-Kan/Pancake-Stack-Net/wiki/Continuous-debugging
 [stepbystepdebugging]: https://github.com/Shimakaze-Kan/Pancake-Stack-Net/wiki/Step-by-step-debugging
 [errors]: https://github.com/Shimakaze-Kan/Pancake-Stack-Net/wiki/Errors
+[validcode]: https://github.com/Shimakaze-Kan/Pancake-Stack-Net/wiki/Valid-code
